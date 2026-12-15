@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="lover">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melcky Halackys | Portfólio Front-end</title>
+<meta name="description" content="Portfólio de Melcky Halackys, estudante de desenvolvimento Front-end do Programa Trilhas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+<div id="veil" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="logo" href="#topo">Melcky</a>
+  <nav aria-label="Principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#skills">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button id="era" type="button" aria-label="Trocar de era para folklore">
+    <span class="dot"></span><span id="eraName">Lover</span>
+  </button>
+</header>
+
+<main id="topo">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hello">Oi, eu sou</p>
+      <h1>Melcky Halackys</h1>
+      <p class="role">Estudante de desenvolvimento Front-end. Transformo ideias em páginas animadas e interativas com HTML, CSS e JavaScript.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="https://github.com/melckyh" target="_blank" rel="noopener">Meu GitHub</a>
+      </div>
+    </div>
+    <div class="vinyl" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="label" id="eraTitle">Lover</div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap about">
+      <h2>Sobre mim</h2>
+      <p>Faço parte do Programa Trilhas, na plataforma +Robotic, onde estudo desenvolvimento Front-end. Aprendo construindo: cada desafio do programa virou um projeto no GitHub.</p>
+      <p>Gosto de detalhes que dão vida à interface, como transições suaves, interação com o mouse e temas que mudam o clima da página inteira. Este portfólio é um exemplo: ele começa na era Lover e depois vira folklore.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Habilidades</h2>
+      <ul class="chips"><!-- edite a lista conforme o que você aprendeu -->
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git e GitHub</li><li>Design responsivo</li><li>Animações com CSS</li><li>Publicação na Vercel e no GitHub Pages</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <div class="wrap">
+      <h2>Projetos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Desafio 2: formulário de cadastro</h3>
+          <p>Formulário com validação dos campos, feito em dupla com HTML, CSS e JavaScript.</p>
+          <a href="https://github.com/melckylegal/Desafio-2-Trilhas" target="_blank" rel="noopener">Ver repositório</a>
+        </article>
+        <article class="card">
+          <h3>Exercícios das aulas</h3>
+          <p>Miniprojetos e exercícios feitos ao longo do Programa Trilhas.</p>
+          <!-- TODO: troque pelo link do repositório com os exercícios -->
+          <a href="https://github.com/melckyh?tab=repositories" target="_blank" rel="noopener">Ver no GitHub</a>
+        </article>
+        <article class="card">
+          <h3>Este portfólio</h3>
+          <p>Duas eras visuais, Lover e folklore, com troca animada e efeitos que seguem o mouse.</p>
+          <!-- TODO: troque pelo nome real do repositório do portfólio -->
+          <a href="https://github.com/melckyh/portfolio" target="_blank" rel="noopener">Ver código</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <h2>Vamos conversar</h2>
+      <p>Quer falar sobre projetos ou oportunidades em Front-end? Me chame por aqui.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/melcky-halackys-4245a1425/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/melckyh" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Feito por Melcky com HTML, CSS e JavaScript. Projeto de fã, sem vínculo oficial com a artista.</footer>
+<script src="script.js"></script>
+</body>
+</html>
